@@ -1,50 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="418" viewBox="0 0 1200 418" role="img">
-<rect width="1200" height="418" fill="#ffffff"/>
-<text x="24" y="34" font-family="Helvetica Neue" font-size="16" font-weight="600" fill="#1f2328">Four layers, in order</text>
-<text x="24" y="56" font-family="Helvetica Neue" font-size="13.5" font-weight="400" fill="#59636e">each one is only meaningful once the one above it holds</text>
-<rect x="24" y="87" width="22" height="22" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
-<text x="35" y="103" font-family="Helvetica Neue" font-size="12.5" font-weight="600" fill="#59636e" text-anchor="middle">1</text>
-<text x="60" y="102" font-family="Helvetica Neue" font-size="14.5" font-weight="600" fill="#1f2328">Graph correctness</text>
-<text x="60" y="123" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#59636e">is what we stored true, sourced, current?</text>
-<rect x="24" y="161" width="22" height="22" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
-<text x="35" y="177" font-family="Helvetica Neue" font-size="12.5" font-weight="600" fill="#59636e" text-anchor="middle">2</text>
-<text x="60" y="176" font-family="Helvetica Neue" font-size="14.5" font-weight="600" fill="#1f2328">Ontology hygiene</text>
-<text x="60" y="197" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#59636e">is the schema consistent, and does it answer what it was built for?</text>
-<rect x="24" y="235" width="22" height="22" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
-<text x="35" y="251" font-family="Helvetica Neue" font-size="12.5" font-weight="600" fill="#59636e" text-anchor="middle">3</text>
-<text x="60" y="250" font-family="Helvetica Neue" font-size="14.5" font-weight="600" fill="#1f2328">Answer groundedness</text>
-<text x="60" y="271" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#59636e">does every claim trace to a source that carries it?</text>
-<rect x="24" y="309" width="22" height="22" rx="5" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
-<text x="35" y="325" font-family="Helvetica Neue" font-size="12.5" font-weight="600" fill="#59636e" text-anchor="middle">4</text>
-<text x="60" y="324" font-family="Helvetica Neue" font-size="14.5" font-weight="600" fill="#1f2328">Baseline comparison</text>
-<text x="60" y="345" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#59636e">better than a plain model and ordinary RAG?</text>
-<rect x="660" y="86" width="516" height="288" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
-<rect x="660" y="86" width="516" height="40" rx="6" fill="#f6f8fa"/>
-<rect x="660" y="120" width="516" height="6" fill="#f6f8fa"/>
-<line x1="660" y1="126" x2="1176" y2="126" stroke="#d1d9e0" stroke-width="1"/>
-<text x="676" y="112" font-family="Helvetica Neue" font-size="13.5" font-weight="600" fill="#1f2328">Release gate</text>
-<text x="1160" y="112" font-family="Helvetica Neue" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">example run · 4 layers · 12 checks</text>
-<rect x="676" y="142" width="78" height="21" rx="10" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
-<text x="715" y="157" font-family="Helvetica Neue" font-size="11.5" font-weight="600" fill="#9a6700" text-anchor="middle">BLOCKED</text>
-<text x="764" y="157" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">by three named checks</text>
-<line x1="677" y1="181" x2="677" y2="193" stroke="#9a6700" stroke-width="3"/>
-<text x="690" y="191" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">provenance coverage</text>
-<text x="1058" y="191" font-family="Menlo" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">0.80</text>
-<text x="1160" y="191" font-family="Helvetica Neue" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">needs ≥ 0.95</text>
-<line x1="677" y1="214" x2="677" y2="226" stroke="#9a6700" stroke-width="3"/>
-<text x="690" y="224" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">citation precision</text>
-<text x="1058" y="224" font-family="Menlo" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">0.60</text>
-<text x="1160" y="224" font-family="Helvetica Neue" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">needs ≥ 0.90</text>
-<line x1="677" y1="247" x2="677" y2="259" stroke="#9a6700" stroke-width="3"/>
-<text x="690" y="257" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">unsupported rate</text>
-<text x="1058" y="257" font-family="Menlo" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">0.40</text>
-<text x="1160" y="257" font-family="Helvetica Neue" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">needs ≤ 0.05</text>
-<text x="676" y="303" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#59636e">while passing both baselines</text>
-<circle cx="681" cy="328" r="4" fill="#1a7f37"/>
-<text x="694" y="333" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">beats a plain model</text>
-<text x="1058" y="333" font-family="Menlo" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">0.71</text>
-<circle cx="681" cy="358" r="4" fill="#1a7f37"/>
-<text x="694" y="363" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#1f2328">beats standard RAG</text>
-<text x="1058" y="363" font-family="Menlo" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">0.58</text>
-<text x="24" y="400" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#818b98">No weighted mean: a 0.91 composite can hide a 0.40 unsupported-claim rate, so the gate names its blockers.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="632" viewBox="0 0 880 632" role="img">
+<rect width="880" height="632" fill="#ffffff"/>
+<text x="28" y="50" font-family="Helvetica Neue" font-size="30" font-weight="600" fill="#1f2328">Four layers, in order</text>
+<text x="28" y="84" font-family="Helvetica Neue" font-size="23" font-weight="400" fill="#59636e">each one is only meaningful once the one above it holds</text>
+<rect x="40" y="128" width="800" height="62" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="64.0" y="168" font-family="Helvetica Neue" font-size="24" font-weight="600" fill="#818b98">1</text>
+<text x="98.0" y="168" font-family="Helvetica Neue" font-size="25" font-weight="500" fill="#1f2328">Is what we stored true and sourced?</text>
+<rect x="80" y="202" width="720" height="62" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="104.0" y="242" font-family="Helvetica Neue" font-size="24" font-weight="600" fill="#818b98">2</text>
+<text x="138.0" y="242" font-family="Helvetica Neue" font-size="25" font-weight="500" fill="#1f2328">Is the schema consistent?</text>
+<rect x="120" y="276" width="640" height="62" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="144.0" y="316" font-family="Helvetica Neue" font-size="24" font-weight="600" fill="#818b98">3</text>
+<text x="178.0" y="316" font-family="Helvetica Neue" font-size="25" font-weight="500" fill="#1f2328">Does every claim trace to a source?</text>
+<rect x="160" y="350" width="560" height="62" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="184.0" y="390" font-family="Helvetica Neue" font-size="24" font-weight="600" fill="#818b98">4</text>
+<text x="218.0" y="390" font-family="Helvetica Neue" font-size="25" font-weight="500" fill="#1f2328">Better than a plain model and RAG?</text>
+<rect x="160" y="458" width="560" height="118" rx="10" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+<text x="440" y="498" font-family="Helvetica Neue" font-size="27" font-weight="600" fill="#9a6700" text-anchor="middle">Release gate: BLOCKED</text>
+<text x="440" y="534" font-family="Helvetica Neue" font-size="23" font-weight="400" fill="#1f2328" text-anchor="middle">provenance coverage 0.80, needs 0.95</text>
+<text x="440" y="562" font-family="Helvetica Neue" font-size="23" font-weight="400" fill="#59636e" text-anchor="middle">two more checks named, both baselines passed</text>
+<text x="28" y="614" font-family="Helvetica Neue" font-size="21" font-weight="400" fill="#818b98">No weighted mean: an average would have waved this through.</text>
 </svg>
